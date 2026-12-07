@@ -41,27 +41,28 @@ Multichar_Symbols
 +PRONDem+NA+ObvSg +PRONDem+NA+ProxPl +PRONDem+NA+ProxSg +PRONDem+NI+Pl
 +PRONDem+NI+Sg +PRONDub+NA+ObvPl +PRONDub+NA+ObvSg +PRONDub+NA+ProxPl
 +PRONDub+NA+ProxSg +PRONDub+NI+Pl +PRONDub+NI+Sg +PRONIndf+NA
-+PRONIndf+NA+ProxPl +PRONIndf+NI +PRONInter+NA +PRONInter+NA+ObvPl
-+PRONInter+NA+ObvSg +PRONInter+NA+ProxPl +PRONInter+NA+ProxSg +PRONInter+NI+Pl
-+PRONInter+NI+Sg +PRONPer+NA+1Sg +PRONPer+NA+2Pl +PRONPer+NA+2Sg
-+PRONPer+NA+3Pl +PRONPer+NA+3Sg +PRONPer+NA+Excl +PRONPer+NA+Incl +PRONPret+NA
-+PRONSim+NA+ObvPl +PRONSim+NA+ObvSg +PRONSim+NA+ProxPl +PRONSim+NA+ProxSg
-+PRONSim+NI+Pl +PRONSim+NI+Sg +Pcp +Pej +Pl +Pos +Poss +Prb +Pret +ProxPl
-+ProxSg +Prt +Recip/di +Reflex/dizo +Sg +Sim +VAI +VAIO +VAIPL +VII +VIIPL +VTA
-+VTI +Voc +XObj +XSubj @P.Paradigm.ADVConj@ @P.Paradigm.ADVDeg@
-@P.Paradigm.ADVDisc@ @P.Paradigm.ADVDub@ @P.Paradigm.ADVGram@
-@P.Paradigm.ADVInter@ @P.Paradigm.ADVLoc@ @P.Paradigm.ADVMan@
-@P.Paradigm.ADVNeg@ @P.Paradigm.ADVPred@ @P.Paradigm.ADVQnt@
-@P.Paradigm.ADVTmp@ @P.Paradigm.NA@ @P.Paradigm.NAD@ @P.Paradigm.NI@
-@P.Paradigm.NID@ @P.Paradigm.NUM@ @P.Paradigm.NamePerson@
-@P.Paradigm.NamePlace@ @P.Paradigm.NameVocative@ @P.Paradigm.PCAsp@
-@P.Paradigm.PCDisc@ @P.Paradigm.PCEmph@ @P.Paradigm.PCInterj@
-@P.Paradigm.PRONDem+NA+ObvPl@ @P.Paradigm.PRONDem+NA+ObvSg@
-@P.Paradigm.PRONDem+NA+ProxPl@ @P.Paradigm.PRONDem+NA+ProxSg@
-@P.Paradigm.PRONDem+NI+Pl@ @P.Paradigm.PRONDem+NI+Sg@
-@P.Paradigm.PRONDub+NA+ObvPl@ @P.Paradigm.PRONDub+NA+ObvSg@
-@P.Paradigm.PRONDub+NA+ProxPl@ @P.Paradigm.PRONDub+NA+ProxSg@
-@P.Paradigm.PRONDub+NI+Pl@ @P.Paradigm.PRONDub+NI+Sg@
++PRONIndf+NA+ObvPl +PRONIndf+NA+ProxPl +PRONIndf+NI +PRONInter+NA
++PRONInter+NA+ObvPl +PRONInter+NA+ObvSg +PRONInter+NA+ProxPl
++PRONInter+NA+ProxSg +PRONInter+NI+Pl +PRONInter+NI+Sg +PRONPer+NA+1Sg
++PRONPer+NA+2Pl +PRONPer+NA+2Sg +PRONPer+NA+3Pl +PRONPer+NA+3Sg
++PRONPer+NA+Excl +PRONPer+NA+Incl +PRONPret+NA +PRONSim+NA+ObvPl
++PRONSim+NA+ObvSg +PRONSim+NA+ProxPl +PRONSim+NA+ProxSg +PRONSim+NI+Pl
++PRONSim+NI+Sg +Pcp +Pej +Pl +Pos +Poss +Prb +Pret +ProxPl +ProxSg +Prt
++Recip/di +Reflex/dizo +Sg +Sim +VAI +VAIO +VAIPL +VII +VIIPL +VTA +VTI +Voc
++XObj +XSubj @P.Paradigm.ADVConj@ @P.Paradigm.ADVDeg@ @P.Paradigm.ADVDisc@
+@P.Paradigm.ADVDub@ @P.Paradigm.ADVGram@ @P.Paradigm.ADVInter@
+@P.Paradigm.ADVLoc@ @P.Paradigm.ADVMan@ @P.Paradigm.ADVNeg@
+@P.Paradigm.ADVPred@ @P.Paradigm.ADVQnt@ @P.Paradigm.ADVTmp@ @P.Paradigm.NA@
+@P.Paradigm.NAD@ @P.Paradigm.NI@ @P.Paradigm.NID@ @P.Paradigm.NUM@
+@P.Paradigm.NamePerson@ @P.Paradigm.NamePlace@ @P.Paradigm.NameVocative@
+@P.Paradigm.PCAsp@ @P.Paradigm.PCDisc@ @P.Paradigm.PCEmph@
+@P.Paradigm.PCInterj@ @P.Paradigm.PRONDem+NA+ObvPl@
+@P.Paradigm.PRONDem+NA+ObvSg@ @P.Paradigm.PRONDem+NA+ProxPl@
+@P.Paradigm.PRONDem+NA+ProxSg@ @P.Paradigm.PRONDem+NI+Pl@
+@P.Paradigm.PRONDem+NI+Sg@ @P.Paradigm.PRONDub+NA+ObvPl@
+@P.Paradigm.PRONDub+NA+ObvSg@ @P.Paradigm.PRONDub+NA+ProxPl@
+@P.Paradigm.PRONDub+NA+ProxSg@ @P.Paradigm.PRONDub+NI+Pl@
+@P.Paradigm.PRONDub+NI+Sg@ @P.Paradigm.PRONIndf+NA+ObvPl@
 @P.Paradigm.PRONIndf+NA+ProxPl@ @P.Paradigm.PRONIndf+NA@
 @P.Paradigm.PRONIndf+NI@ @P.Paradigm.PRONInter+NA+ObvPl@
 @P.Paradigm.PRONInter+NA+ObvSg@ @P.Paradigm.PRONInter+NA+ProxPl@
@@ -91,31 +92,32 @@ Multichar_Symbols
 @R.Paradigm.PRONDub+NA+ObvPl@ @R.Paradigm.PRONDub+NA+ObvSg@
 @R.Paradigm.PRONDub+NA+ProxPl@ @R.Paradigm.PRONDub+NA+ProxSg@
 @R.Paradigm.PRONDub+NI+Pl@ @R.Paradigm.PRONDub+NI+Sg@
-@R.Paradigm.PRONIndf+NA+ProxPl@ @R.Paradigm.PRONIndf+NA@
-@R.Paradigm.PRONIndf+NI@ @R.Paradigm.PRONInter+NA+ObvPl@
-@R.Paradigm.PRONInter+NA+ObvSg@ @R.Paradigm.PRONInter+NA+ProxPl@
-@R.Paradigm.PRONInter+NA+ProxSg@ @R.Paradigm.PRONInter+NA@
-@R.Paradigm.PRONInter+NI+Pl@ @R.Paradigm.PRONInter+NI+Sg@
-@R.Paradigm.PRONPer+NA+1Sg@ @R.Paradigm.PRONPer+NA+2Pl@
-@R.Paradigm.PRONPer+NA+2Sg@ @R.Paradigm.PRONPer+NA+3Pl@
-@R.Paradigm.PRONPer+NA+3Sg@ @R.Paradigm.PRONPer+NA+Excl@
-@R.Paradigm.PRONPer+NA+Incl@ @R.Paradigm.PRONPret+NA@
-@R.Paradigm.PRONSim+NA+ObvPl@ @R.Paradigm.PRONSim+NA+ObvSg@
-@R.Paradigm.PRONSim+NA+ProxPl@ @R.Paradigm.PRONSim+NA+ProxSg@
-@R.Paradigm.PRONSim+NI+Pl@ @R.Paradigm.PRONSim+NI+Sg@ @R.Paradigm.VAI@
-@R.Paradigm.VAIO@ @R.Paradigm.VAIPL@ @R.Paradigm.VII@ @R.Paradigm.VIIPL@
-@R.Paradigm.VTA@ @R.Paradigm.VTI@ @R.Prefix.%<CHCNJ%>@ @R.Prefix.G@
-@R.Prefix.GI@ @R.Prefix.GIDW@ @R.Prefix.N@ @R.Prefix.NI@ @R.Prefix.NONE@
-@R.Prefix.O@ @R.Prefix.W@ @U.Order.Cnj@ @U.Order.Ind@ @U.Order.Other@
-CL%/ADVConj%/dash+ CL%/PCDisc%/go+ CL%/PCDisc%/sa+ ChCnj+ PNLex%/aabaakawi+
-PNLex%/aabiji+ PNLex%/aabitaa+ PNLex%/aabitawi+ PNLex%/aagawi+ PNLex%/aako+
-PNLex%/aanike+ PNLex%/aaniko+ PNLex%/aanji+ PNLex%/aapiji+ PNLex%/aazhawi+
-PNLex%/agaami+ PNLex%/agaasi+ PNLex%/agiji+ PNLex%/agwaa+ PNLex%/anaami+
-PNLex%/anama'e+ PNLex%/anda+ PNLex%/ando+ PNLex%/animiko+ PNLex%/asabi+
-PNLex%/ashki+ PNLex%/asho+ PNLex%/awasi+ PNLex%/ayaangwaami+ PNLex%/azhe+
-PNLex%/baashki+ PNLex%/baataa+ PNLex%/baate+ PNLex%/baazhiji+ PNLex%/bagaki+
-PNLex%/bagami+ PNLex%/bagone+ PNLex%/bagwaji+ PNLex%/bake+ PNLex%/bakobii+
-PNLex%/bapagone+ PNLex%/besho+ PNLex%/bibine+ PNLex%/bichi+ PNLex%/bigii+
+@R.Paradigm.PRONIndf+NA+ObvPl@ @R.Paradigm.PRONIndf+NA+ProxPl@
+@R.Paradigm.PRONIndf+NA@ @R.Paradigm.PRONIndf+NI@
+@R.Paradigm.PRONInter+NA+ObvPl@ @R.Paradigm.PRONInter+NA+ObvSg@
+@R.Paradigm.PRONInter+NA+ProxPl@ @R.Paradigm.PRONInter+NA+ProxSg@
+@R.Paradigm.PRONInter+NA@ @R.Paradigm.PRONInter+NI+Pl@
+@R.Paradigm.PRONInter+NI+Sg@ @R.Paradigm.PRONPer+NA+1Sg@
+@R.Paradigm.PRONPer+NA+2Pl@ @R.Paradigm.PRONPer+NA+2Sg@
+@R.Paradigm.PRONPer+NA+3Pl@ @R.Paradigm.PRONPer+NA+3Sg@
+@R.Paradigm.PRONPer+NA+Excl@ @R.Paradigm.PRONPer+NA+Incl@
+@R.Paradigm.PRONPret+NA@ @R.Paradigm.PRONSim+NA+ObvPl@
+@R.Paradigm.PRONSim+NA+ObvSg@ @R.Paradigm.PRONSim+NA+ProxPl@
+@R.Paradigm.PRONSim+NA+ProxSg@ @R.Paradigm.PRONSim+NI+Pl@
+@R.Paradigm.PRONSim+NI+Sg@ @R.Paradigm.VAI@ @R.Paradigm.VAIO@
+@R.Paradigm.VAIPL@ @R.Paradigm.VII@ @R.Paradigm.VIIPL@ @R.Paradigm.VTA@
+@R.Paradigm.VTI@ @R.Prefix.%<CHCNJ%>@ @R.Prefix.G@ @R.Prefix.GI@
+@R.Prefix.GIDW@ @R.Prefix.N@ @R.Prefix.NI@ @R.Prefix.NONE@ @R.Prefix.O@
+@R.Prefix.W@ @U.Order.Cnj@ @U.Order.Ind@ @U.Order.Other@ CL%/ADVConj%/dash+
+CL%/PCDisc%/go+ CL%/PCDisc%/sa+ ChCnj+ PNLex%/aabaakawi+ PNLex%/aabiji+
+PNLex%/aabitaa+ PNLex%/aabitawi+ PNLex%/aagawi+ PNLex%/aako+ PNLex%/aanike+
+PNLex%/aaniko+ PNLex%/aanji+ PNLex%/aapiji+ PNLex%/aazhawi+ PNLex%/agaami+
+PNLex%/agaasi+ PNLex%/agiji+ PNLex%/agwaa+ PNLex%/anaami+ PNLex%/anama'e+
+PNLex%/anda+ PNLex%/ando+ PNLex%/animiko+ PNLex%/asabi+ PNLex%/ashki+
+PNLex%/asho+ PNLex%/awasi+ PNLex%/ayaangwaami+ PNLex%/azhe+ PNLex%/baashki+
+PNLex%/baataa+ PNLex%/baate+ PNLex%/baazhiji+ PNLex%/bagaki+ PNLex%/bagami+
+PNLex%/bagone+ PNLex%/bagwaji+ PNLex%/bake+ PNLex%/bakobii+ PNLex%/bapagone+
+PNLex%/bashkoji+ PNLex%/besho+ PNLex%/bibine+ PNLex%/bichi+ PNLex%/bigii+
 PNLex%/bigishki+ PNLex%/bigwaji+ PNLex%/biichi+ PNLex%/biimasko+ PNLex%/biimi+
 PNLex%/biimisko+ PNLex%/biindige+ PNLex%/biini+ PNLex%/biinishi+ PNLex%/biinji+
 PNLex%/biisaawangi+ PNLex%/biisadaawangi+ PNLex%/biisi+ PNLex%/biitawi+
@@ -131,10 +133,10 @@ PNLex%/giimooji+ PNLex%/giiwe+ PNLex%/giiwitaa+ PNLex%/giiwitaawi+
 PNLex%/giizhi+ PNLex%/giizhii+ PNLex%/gijigi+ PNLex%/gimooji+ PNLex%/ginibi+
 PNLex%/ginwaako+ PNLex%/ginwaakojii+ PNLex%/gipagi+ PNLex%/goji+ PNLex%/goshko+
 PNLex%/gwayako+ PNLex%/gwiinawi+ PNLex%/iniwe+ PNLex%/ishkwaa+ PNLex%/ishkwe+
-PNLex%/ishpi+ PNLex%/jaagi+ PNLex%/jiigewe+ PNLex%/jiigi+ PNLex%/maajii+
-PNLex%/maamawoo+ PNLex%/maazhi+ PNLex%/madaabii+ PNLex%/madwe+ PNLex%/maji+
-PNLex%/makade+ PNLex%/manaa+ PNLex%/mangi+ PNLex%/mayagi+ PNLex%/megwaa+
-PNLex%/megwe+ PNLex%/meshkoji+ PNLex%/michi+ PNLex%/miigwechiwi+
+PNLex%/ishpi+ PNLex%/jaagi+ PNLex%/jiigewe+ PNLex%/jiigi+ PNLex%/jiigiwe+
+PNLex%/maajii+ PNLex%/maamawoo+ PNLex%/maazhi+ PNLex%/madaabii+ PNLex%/madwe+
+PNLex%/maji+ PNLex%/makade+ PNLex%/manaa+ PNLex%/mangi+ PNLex%/mayagi+
+PNLex%/megwaa+ PNLex%/megwe+ PNLex%/meshkoji+ PNLex%/michi+ PNLex%/miigwechiwi+
 PNLex%/miikawaaji+ PNLex%/mino+ PNLex%/mishi+ PNLex%/misko+ PNLex%/mizhisha+
 PNLex%/miziwe+ PNLex%/naabe+ PNLex%/naabi+ PNLex%/naaji+ PNLex%/naawi+
 PNLex%/nabagi+ PNLex%/nabane+ PNLex%/namaji+ PNLex%/namanji+ PNLex%/nanda+
@@ -186,15 +188,15 @@ PVLex%/giiwitaawi+ PVLex%/giizhi+ PVLex%/giizhii+ PVLex%/gijigi+
 PVLex%/gimooji+ PVLex%/ginibi+ PVLex%/ginwaako+ PVLex%/ginwaakojii+
 PVLex%/gipagi+ PVLex%/goji+ PVLex%/goshko+ PVLex%/gwayako+ PVLex%/gwiinawi+
 PVLex%/iniwe+ PVLex%/ishkwaa+ PVLex%/ishkwe+ PVLex%/ishpi+ PVLex%/jaagi+
-PVLex%/jiigewe+ PVLex%/jiigi+ PVLex%/maajii+ PVLex%/maamawi+ PVLex%/maamawoo+
-PVLex%/maazhi+ PVLex%/madaabii+ PVLex%/madwe+ PVLex%/maji+ PVLex%/makade+
-PVLex%/manaa+ PVLex%/mangi+ PVLex%/mayagi+ PVLex%/megwaa+ PVLex%/megwe+
-PVLex%/meshkoji+ PVLex%/michi+ PVLex%/miigwechiwi+ PVLex%/miikawaaji+
-PVLex%/mino+ PVLex%/mishi+ PVLex%/misko+ PVLex%/mizhisha+ PVLex%/miziwe+
-PVLex%/naabe+ PVLex%/naabi+ PVLex%/naaji+ PVLex%/naawi+ PVLex%/nabagi+
-PVLex%/nabane+ PVLex%/namaji+ PVLex%/namanji+ PVLex%/nanda+ PVLex%/nando+
-PVLex%/nazhike+ PVLex%/nibaaji+ PVLex%/niibaa+ PVLex%/niigaani+ PVLex%/niiji+
-PVLex%/niisi+ PVLex%/niminaawe+ PVLex%/nisawi+ PVLex%/nishike+
+PVLex%/jiigewe+ PVLex%/jiigi+ PVLex%/jiigiwe+ PVLex%/maajii+ PVLex%/maamawi+
+PVLex%/maamawoo+ PVLex%/maazhi+ PVLex%/madaabii+ PVLex%/madwe+ PVLex%/maji+
+PVLex%/makade+ PVLex%/manaa+ PVLex%/mangi+ PVLex%/mashkawi+ PVLex%/mayagi+
+PVLex%/megwaa+ PVLex%/megwe+ PVLex%/meshkoji+ PVLex%/michi+ PVLex%/miigwechiwi+
+PVLex%/miikawaaji+ PVLex%/mino+ PVLex%/mishi+ PVLex%/misko+ PVLex%/mizhisha+
+PVLex%/miziwe+ PVLex%/naabe+ PVLex%/naabi+ PVLex%/naaji+ PVLex%/naawi+
+PVLex%/nabagi+ PVLex%/nabane+ PVLex%/namaji+ PVLex%/namanji+ PVLex%/nanda+
+PVLex%/nando+ PVLex%/nazhike+ PVLex%/nibaaji+ PVLex%/niibaa+ PVLex%/niigaani+
+PVLex%/niiji+ PVLex%/niisi+ PVLex%/niminaawe+ PVLex%/nisawi+ PVLex%/nishike+
 PVLex%/nishkaaji+ PVLex%/nisibi+ PVLex%/nitaa+ PVLex%/nitami+ PVLex%/noogi+
 PVLex%/nooji+ PVLex%/nooki+ PVLex%/noonde+ PVLex%/noosooki+ PVLex%/noozhe+
 PVLex%/ogiji+ PVLex%/ojaanimi+ PVLex%/ojibwe+ PVLex%/oke+ PVLex%/oko+
@@ -203,15 +205,15 @@ PVLex%/oshki+ PVLex%/ozaawi+ PVLex%/ozhaashi+ PVLex%/ozhaawashko+
 PVLex%/waabani+ PVLex%/waabanoo+ PVLex%/waabi+ PVLex%/waabijii+
 PVLex%/waabishki+ PVLex%/waanda+ PVLex%/waasamoo+ PVLex%/waasiko+
 PVLex%/waawiye+ PVLex%/wagiji+ PVLex%/wake+ PVLex%/wanako+ PVLex%/wani+
-PVLex%/wenda+ PVLex%/wiiji+ PVLex%/wiimaa+ PVLex%/wiinge+ PVLex%/wiisagi+
-PVLex%/wiishkobi+ PVLex%/zaabi+ PVLex%/zaagiji+ PVLex%/zazegaa+
-PVLex%/zhaawani+ PVLex%/zhigaji+ PVLex%/zhiibaa+ PVLex%/zhiiwi+
-PVLex%/ziiwiski+ PVQnt%/aabita+ PVQnt%/ashi-bezhigo+ PVQnt%/ashi-ingodwaaso+
-PVQnt%/ashi-ishwaaso+ PVQnt%/ashi-naano+ PVQnt%/ashi-ngodwaaso+
-PVQnt%/ashi-niiwo+ PVQnt%/ashi-niiyo+ PVQnt%/ashi-niizho+
-PVQnt%/ashi-niizhwaaso+ PVQnt%/ashi-ningodwaaso+ PVQnt%/ashi-nishwaaso+
-PVQnt%/ashi-niso+ PVQnt%/ashi-zhaangaso+ PVQnt%/bezhigo+ PVQnt%/ingo+
-PVQnt%/ingodwaaso+ PVQnt%/ishwaaso+ PVQnt%/midaaso+ PVQnt%/naano+
+PVLex%/wasigone+ PVLex%/wenda+ PVLex%/wiiji+ PVLex%/wiikwaji+ PVLex%/wiimaa+
+PVLex%/wiinge+ PVLex%/wiisagi+ PVLex%/wiishkobi+ PVLex%/zaabi+ PVLex%/zaagiji+
+PVLex%/zazegaa+ PVLex%/zhaawani+ PVLex%/zhigaji+ PVLex%/zhiibaa+ PVLex%/zhiiwi+
+PVLex%/ziiwiski+ PVLex%/zoongi+ PVQnt%/aabita+ PVQnt%/ashi-bezhigo+
+PVQnt%/ashi-ingodwaaso+ PVQnt%/ashi-ishwaaso+ PVQnt%/ashi-naano+
+PVQnt%/ashi-ngodwaaso+ PVQnt%/ashi-niiwo+ PVQnt%/ashi-niiyo+
+PVQnt%/ashi-niizho+ PVQnt%/ashi-niizhwaaso+ PVQnt%/ashi-ningodwaaso+
+PVQnt%/ashi-nishwaaso+ PVQnt%/ashi-niso+ PVQnt%/ashi-zhaangaso+ PVQnt%/bezhigo+
+PVQnt%/ingo+ PVQnt%/ingodwaaso+ PVQnt%/ishwaaso+ PVQnt%/midaaso+ PVQnt%/naano+
 PVQnt%/nenishwaaswi+ PVQnt%/ngo+ PVQnt%/ngodwaaso+ PVQnt%/niiwo+ PVQnt%/niiyo+
 PVQnt%/niizho+ PVQnt%/niizhwaaso+ PVQnt%/ningo+ PVQnt%/ningodwaaso+
 PVQnt%/nishwaaso+ PVQnt%/niso+ PVQnt%/zhaangaso+ PVRel%/ako+ PVRel%/apiichi+
@@ -222,13 +224,13 @@ PVTense%/jibwaa+ PVTense%/wii'+ PVTense%/wii+ V1 a1 i1 i2 n1 s1 w1 w2 y1 y2
 
 ! Filled in based on the POS described by the config files.
 LEXICON Root
-PreadverbRoot ;
-NounRoot ;
-NumeralRoot ;
-PrenounRoot ;
-VerbRoot ;
 ProperNounRoot ;
-AdverbRoot ;
-ParticleRoot ;
+NounRoot ;
+PrenounRoot ;
 PronounRoot ;
 PreverbRoot ;
+AdverbRoot ;
+ParticleRoot ;
+NumeralRoot ;
+VerbRoot ;
+PreadverbRoot ;

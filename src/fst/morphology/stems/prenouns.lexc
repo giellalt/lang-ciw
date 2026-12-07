@@ -234,6 +234,8 @@ PNLex%/biitawi+:biitawiw2 LexPNBoundary ;
 PNLex%/gawi+:gawiw2 LexPNBoundary ;
 PNLex%/anda+:andaw2 LexPNBoundary ;
 PNLex%/nitami+:nitamiw2 LexPNBoundary ;
+PNLex%/bashkoji+:bashkojiw2 LexPNBoundary ;
+PNLex%/jiigiwe+:jiigiwe LexPNBoundary ;
 PNQnt%/aabita+:aabitaw2 LexPNBoundary ;
 PNQnt%/ashi-ingodwaaso+:ashi-ingodwaasow2 LexPNBoundary ;
 PNQnt%/ashi-ishwaaso+:ashi-ishwaasow2 LexPNBoundary ;

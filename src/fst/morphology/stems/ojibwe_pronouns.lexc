@@ -11,6 +11,7 @@ LEXICON PronounRoot
 @P.Paradigm.PRONDub+NA+ProxSg@ PRONDub+NA+ProxSg_Prefix ;
 @P.Paradigm.PRONDub+NI+Pl@ PRONDub+NI+Pl_Prefix ;
 @P.Paradigm.PRONDub+NI+Sg@ PRONDub+NI+Sg_Prefix ;
+@P.Paradigm.PRONIndf+NA+ObvPl@ PRONIndf+NA+ObvPl_Prefix ;
 @P.Paradigm.PRONIndf+NA+ProxPl@ PRONIndf+NA+ProxPl_Prefix ;
 @P.Paradigm.PRONIndf+NA@ PRONIndf+NA_Prefix ;
 @P.Paradigm.PRONIndf+NI@ PRONIndf+NI_Prefix ;
@@ -69,6 +70,7 @@ LEXICON PronounStems
 @R.Paradigm.PRONDub+NA+ProxSg@ PRONDub+NA+ProxSg_Stems ;
 @R.Paradigm.PRONDub+NI+Pl@ PRONDub+NI+Pl_Stems ;
 @R.Paradigm.PRONDub+NI+Sg@ PRONDub+NI+Sg_Stems ;
+@R.Paradigm.PRONIndf+NA+ObvPl@ PRONIndf+NA+ObvPl_Stems ;
 @R.Paradigm.PRONIndf+NA+ProxPl@ PRONIndf+NA+ProxPl_Stems ;
 @R.Paradigm.PRONIndf+NA@ PRONIndf+NA_Stems ;
 @R.Paradigm.PRONIndf+NI@ PRONIndf+NI_Stems ;
@@ -284,6 +286,7 @@ iniwe PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 iniwedi:iniwediw2 PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 iniwedin PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 iniwen PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
+iye PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 ono:onow2 PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 onow PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
 onowe PRONDem+NA+ObvSg_Class=PRONDem+NA+ObvSg_Boundary ;
@@ -368,6 +371,7 @@ iniwe PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 iniwedi:iniwediw2 PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 iniwedin PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 iniwen PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
+iye PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 ono:onow2 PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 onow PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
 onowe PRONDem+NA+ObvPl_Class=PRONDem+NA+ObvPl_Boundary ;
@@ -548,6 +552,7 @@ iniwe PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 iniwedi:iniwediw2 PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 iniwedin PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 iniwen PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
+iye PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 ono:onow2 PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 onow PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
 onowe PRONDem+NI+Pl_Class=PRONDem+NI+Pl_Boundary ;
@@ -1179,6 +1184,78 @@ LEXICON PRONIndf+NA+ProxPl_Class=PRONIndf+NA+ProxPl_Flags_Prefix=NONE
 
 LEXICON PRONIndf+NA+ProxPl_Class=PRONIndf+NA+ProxPl_Prefix=NONE_Order=Other_Endings
 +PRONIndf+NA+ProxPl: EncliticRoot ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl                                          !
+!         Prefixes                                                             !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Prefix
+@P.Prefix.NONE@ PRONIndf+NA+ObvPl_PrefixBoundary ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl                                          !
+!         Morpheme boundary between prefix and stem                            !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_PrefixBoundary
+0:%<%< PronounStems ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl                                          !
+!         Stems                                                                !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Stems
+awiya' PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Boundary ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl, Class: PRONIndf+NA+ObvPl                !
+!         Morpheme boundary between stem and suffix                            !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Boundary
+0:%>%> PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Flags ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl, Class: PRONIndf+NA+ObvPl                !
+!         Flag diacritic governing combinations between                        !
+!         prefix and ending                                                    !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Flags
+@R.Prefix.NONE@ PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Flags_Prefix=NONE ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl, Class: PRONIndf+NA+ObvPl                !
+!         Flag diacritic governing combinations between                        !
+!         prefix and ending_Prefix=NONE                                        !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Flags_Prefix=NONE
+@U.Order.Other@ PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Prefix=NONE_Order=Other_Endings ;
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                                                                              !
+!         Paradigm: PRONIndf+NA+ObvPl, Class: PRONIndf+NA+ObvPl, Prefix: NONE, Order: Other
+!         Endings                                                              !
+!                                                                              !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+LEXICON PRONIndf+NA+ObvPl_Class=PRONIndf+NA+ObvPl_Prefix=NONE_Order=Other_Endings
++PRONIndf+NA+ObvPl: EncliticRoot ;
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 !                                                                              !
