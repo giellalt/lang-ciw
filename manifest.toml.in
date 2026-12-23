@@ -20,6 +20,9 @@ legacy_product_codes = [
     { value = "E91166AC-169E-4AAE-B648-3F37E99ED539", kind = "nsis" }
 ]
 
+[package]
+license = "CC-BY-NC-SA-4.0"
+
 [package.speller]
 name = "@GLANGUAGE@"
 version = "@SPELLERVERSION@"
